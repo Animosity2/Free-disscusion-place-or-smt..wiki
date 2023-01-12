@@ -1,5 +1,3 @@
-Welcome to the Blooket-cheats- wiki!
+Welcome to the home.
 
-This wiki and project in general is very early and will have little to no code.
-
-When will updates happen? I couldn't tell you.
+AKA the desert.
